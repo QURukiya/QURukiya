@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Quazi Umme Rukiya | Remote Sensing and GeoAI</title>
+  <desc id="desc">Deep blue banner with a stylized satellite orbit, Earth contour lines, and a gold accent.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b2033"/><stop offset="1" stop-color="#163e4a"/></linearGradient>
+    <radialGradient id="globe"><stop stop-color="#225761"/><stop offset="1" stop-color="#0d293c"/></radialGradient>
+    <clipPath id="earth"><circle cx="1058" cy="160" r="202"/></clipPath>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#9ac7c7" stroke-opacity=".12" fill="none"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#3c6470"/>
+  <g clip-path="url(#earth)">
+    <circle cx="1058" cy="160" r="202" fill="url(#globe)"/>
+    <rect x="850" width="350" height="320" fill="url(#grid)"/>
+    <g stroke="#63bab0" stroke-width="1.4" opacity=".55" fill="none">
+      <path d="M835 67Q922 2 986 76T1100 110T1240 42"/><path d="M835 83Q922 18 986 92T1100 126T1240 58"/><path d="M835 99Q922 34 986 108T1100 142T1240 74"/><path d="M835 115Q922 50 986 124T1100 158T1240 90"/><path d="M835 131Q922 66 986 140T1100 174T1240 106"/><path d="M835 147Q922 82 986 156T1100 190T1240 122"/><path d="M835 163Q922 98 986 172T1100 206T1240 138"/><path d="M835 179Q922 114 986 188T1100 222T1240 154"/><path d="M835 195Q922 130 986 204T1100 238T1240 170"/><path d="M835 211Q922 146 986 220T1100 254T1240 186"/><path d="M835 227Q922 162 986 236T1100 270T1240 202"/><path d="M835 243Q922 178 986 252T1100 286T1240 218"/><path d="M835 259Q922 194 986 268T1100 302T1240 234"/>
+    </g>
+    <g stroke="#99ddd0" stroke-opacity=".22" fill="none"><ellipse cx="1058" cy="160" rx="100" ry="202"/><path d="M856 160H1260M876 78H1240M876 242H1240M1058 -42V362"/></g>
+  </g>
+  <circle cx="1058" cy="160" r="202" stroke="#8fcac5" stroke-opacity=".48" stroke-width="2" fill="none"/>
+  <ellipse cx="1048" cy="153" rx="231" ry="86" transform="rotate(-35 1048 153)" stroke="#e9b95a" stroke-width="2" opacity=".85" fill="none" stroke-dasharray="7 7"/>
+  <g transform="translate(885 63) rotate(-35)"><rect x="-13" y="-8" width="26" height="16" rx="2" fill="#f1c86e"/><rect x="-47" y="-6" width="29" height="12" rx="2" fill="#94d5d0"/><rect x="18" y="-6" width="29" height="12" rx="2" fill="#94d5d0"/><path d="M-18 0H-13M13 0H18M-38 -6V6M-27 -6V6M28 -6V6M38 -6V6" stroke="#163445" stroke-width="2"/><path d="M0 8V17" stroke="#f1c86e" stroke-width="2"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="52" y="48" width="58" height="5" rx="2.5" fill="#efc16c"/>
+    <text x="52" y="87" font-size="16" letter-spacing="3.5" font-weight="600" fill="#9bd6ce">EARTH OBSERVATION  /  GEOSPATIAL SCIENCE</text>
+    <text x="49" y="158" font-size="53" font-weight="700" letter-spacing="-1.2" fill="#f5f8fa">Quazi Umme Rukiya</text>
+    <text x="52" y="204" font-size="25" font-weight="400" fill="#c6e2e2">Remote Sensing · Hydroclimate · GeoAI</text>
+    <path d="M52 236H720" stroke="#739a9e" stroke-opacity=".55"/>
+    <text x="52" y="269" font-size="18" font-weight="600" fill="#f1c86e">University of Iowa</text>
+    <text x="247" y="269" font-size="18" fill="#b6cfd3">·  Graduate Researcher</text>
+  </g>
+</svg>
