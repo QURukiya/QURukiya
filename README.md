@@ -1,132 +1,67 @@
 <p align="center">
-  <img src="Profile.jpeg" width="180" alt="Quazi Umme Rukiya">
-</p>
-
-<h1 align="center">Quazi Umme Rukiya</h1>
-
-<p align="center">
-  <b>GeoAI & Remote Sensing Researcher</b><br>
-  Civil Engineering → Geography & Geospatial Science
+  <img src="research-banner.svg" width="100%" alt="Quazi Umme Rukiya — Remote Sensing, Hydroclimate and GeoAI, University of Iowa">
 </p>
 
 <p align="center">
-  University of Iowa
+  <a href="#about-me">About</a> &nbsp;·&nbsp;
+  <a href="#research-focus">Research</a> &nbsp;·&nbsp;
+  <a href="#selected-publications">Publications</a> &nbsp;·&nbsp;
+  <a href="#research-tools">Tools</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/quazi-umme-rukiya-a46292425/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:quaziummerukiya@gmail.com">Email</a>
 </p>
 
----
+## About me
 
-## About Me
+<img align="right" src="Profile.jpeg" width="145" alt="Portrait of Quazi Umme Rukiya">
 
-I am a graduate researcher in **Geography at the University of Iowa** with an academic background in **Civil Engineering**.
+I am a graduate researcher in **Geography at the University of Iowa**, with an academic background in **Civil Engineering**. My research combines satellite remote sensing, hydroclimate science, geospatial analysis and machine learning to better understand environmental variability and improve monitoring and prediction of climate-related hazards.
 
-My research lies at the intersection of **remote sensing, hydroclimate science, geospatial analysis, and machine learning**. I work with satellite observations, reanalysis products, and ground-based measurements to investigate environmental variability and improve the monitoring and prediction of soil moisture, agricultural drought, and related climate hazards.
+I am particularly interested in integrating satellite observations, reanalysis and ground measurements with the physical understanding of environmental systems.
 
-My transition from Civil Engineering to Geography has shaped my interest in combining **physical understanding of environmental systems with geospatial data science and GeoAI**.
+<br clear="right">
 
----
+## Research focus
 
-## Research Focus
+| Earth observation | Hydroclimate science | Geospatial intelligence |
+| :--- | :--- | :--- |
+| Satellite remote sensing | Soil moisture dynamics | Spatial statistics and GIS |
+| Radar and microwave observations | Agricultural drought | Machine learning and GeoAI |
+| Satellite–ground data integration | Land–atmosphere interactions | Spatiotemporal modeling |
 
-- 🛰️ Satellite Remote Sensing
-- 🌱 Soil Moisture Monitoring
-- 🌾 Agricultural Drought
-- 🌦️ Climate & Reanalysis Data
-- 🗺️ GIS and Spatial Analysis
-- 🤖 GeoAI & Machine Learning
-- 📍 Ground–Satellite–Reanalysis Data Integration
-- ⏳ Spatiotemporal Environmental Modeling
+## Selected publications
 
----
+**Peer-reviewed journal articles**
 
-## Featured Research
+- [Artificial intelligence driven prediction of sub-daily temperature and wind using a 20-year multi-model comparison across 24 U.S. interior stations](https://doi.org/10.1186/s12302-026-01621-3) · *Environmental Sciences Europe* · 2026
+- [Perception of coastal citizens on the prospect of community-based rainwater harvesting system for sustainable water resource management](https://doi.org/10.1016/j.resconrec.2023.107196) · *Resources, Conservation & Recycling* · 2023
 
-### SMAP L4 × ERA5-Land Soil Moisture Analysis — Iowa
+**Selected preprint**
 
-A reproducible pixel-wise assessment of satellite and reanalysis-based surface soil moisture across Iowa, including:
+- [Machine Learning and Explainable AI for Agricultural Drought Prediction: A Comparative Analysis of Gradient Boosting Methods Using Multi-Source Earth Observation Data](https://eartharxiv.org/repository/view/11878/) · *EarthArXiv* · Preprint
 
-- SMAP L4–ERA5-Land comparison
-- spatial and seasonal agreement analysis
-- soil-moisture drought diagnostics
-- trend and change-point analysis
-- atmospheric controls of dataset disagreement
-- soil-moisture memory and persistence
-- hydroclimate regime classification
-- Random Forest next-month prediction
+## Research tools
 
-<p align="center">
-  <a href="https://github.com/QURukiya/SMAP-L4_ERA5_Soil-Moisture_Iowa">
-    <b>View Project Repository →</b>
-  </a>
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-173E50?style=flat-square&amp;logo=python&amp;logoColor=white">
+  <img alt="Google Earth Engine" src="https://img.shields.io/badge/Google%20Earth%20Engine-173E50?style=flat-square&amp;logo=googleearth&amp;logoColor=white">
+  <img alt="ArcGIS Pro" src="https://img.shields.io/badge/ArcGIS%20Pro-173E50?style=flat-square&amp;logo=arcgis&amp;logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-173E50?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white">
 </p>
 
----
+| Focus | Tools and methods |
+| :--- | :--- |
+| Scientific computing | NumPy, pandas, xarray, SciPy |
+| Geospatial workflows | GeoPandas, Rasterio, Cartopy, Google Earth Engine, GIS |
+| Analysis | Remote sensing, spatial statistics, time-series analysis, machine learning |
+| Data | SMAP, ERA5-Land, satellite and in-situ observations |
 
-## Research Tools
+## Research repositories
 
-**Programming & Data Science**
-
-`Python` · `NumPy` · `pandas` · `xarray` · `SciPy` · `scikit-learn`
-
-**Geospatial & Remote Sensing**
-
-`Google Earth Engine` · `GeoPandas` · `Rasterio` · `Cartopy` · `GIS`
-
-**Methods**
-
-`Remote Sensing` · `Spatial Statistics` · `Time-Series Analysis` · `Machine Learning` · `GeoAI`
+- [SMAP L4 × ERA5-Land soil moisture analysis](https://github.com/QURukiya/SMAP-L4_ERA5_Soil-Moisture_Iowa) — satellite–reanalysis comparison, drought diagnostics, persistence and forecasting.
+- [Iowa soil moisture station validation](https://github.com/QURukiya/iowa-smap-station-validation) — ground–satellite comparison and spatial cross-validation.
 
 ---
 
-## Data I Work With
-
-| Source | Applications |
-|---|---|
-| **Satellite observations** | Soil moisture, vegetation, land-surface monitoring |
-| **Reanalysis data** | Hydroclimate and atmospheric analysis |
-| **Ground observations** | Validation and local environmental characterization |
-| **Geospatial datasets** | Spatial modeling and environmental risk analysis |
-
----
-
-## Current Research Interests
-
-I am particularly interested in developing reproducible geospatial workflows that integrate **satellite, reanalysis, and ground observations** for:
-
-- agricultural drought monitoring
-- soil-moisture dynamics
-- environmental prediction
-- spatial data fusion
-- climate-risk assessment
-- interpretable and trustworthy GeoAI
-
----
-
-## Selected Repository
-
-[![SMAP-ERA5](https://img.shields.io/badge/SMAP--L4_%C3%97_ERA5--Land-Soil_Moisture_Analysis-2F6F9F?style=for-the-badge)](https://github.com/QURukiya/SMAP-L4_ERA5_Soil-Moisture_Iowa)
-
-More research repositories will be added as projects are prepared for reproducible public release.
-
----
-
-## Connect
-
-<p align="left">
-
-<a href="mailto:quaziummerukiya@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square">
-</a>
-
-<a href="https://www.linkedin.com/in/quazi-umme-rukiya-a46292425/">
-  <img src="https://img.shields.io/badge/LinkedIn-Quazi_Umme_Rukiya-blue?style=flat-square&logo=linkedin">
-</a>
-
-</p>
-
-**Google Scholar:** Add your complete Google Scholar profile link here.
-
----
-
-<p align="center">
-  <i>Remote sensing • Hydroclimate • GeoAI • Environmental Data Science</i>
-</p>
+<p align="center"><em>Remote sensing · Hydroclimate · GeoAI · Environmental Data Science</em></p>
+<p align="center"> <a href="mailto:quaziummerukiya@gmail.com">Contact</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/quazi-umme-rukiya-a46292425/">LinkedIn</a> </p>
